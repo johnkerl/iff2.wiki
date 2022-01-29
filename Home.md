@@ -6,7 +6,7 @@
 
 ## Using yamm
 
-* Install [https://github.com/johnkerl/scripts/blob/main/fundam/yamm](yamm) which turns `.mki` files into `.mk` files.
+* Install [yamm](https://github.com/johnkerl/scripts/blob/main/fundam/yamm) which turns `.mki` files into `.mk` files.
 * `cd 32` or `cd 64`
 * `make mk` -- will run `yamm` to turn `.mki` files into `.mk` files
 * `make`
@@ -103,7 +103,7 @@ deadbeef / cafefeed = 1c37e0ce43da1c4d
 
 Following https://exegetotrope.blogspot.com/2013/01/cyclic-random-number-generation-using.html
 
-See also code comments within [https://github.com/johnkerl/iff2/blob/main/64/iff2stepgen.c](iff2stepgen.c).
+See also code comments within [iff2stepgen.c](https://github.com/johnkerl/iff2/blob/main/64/iff2stepgen.c).
 
 ```
 $ ./iff2stepgen 6d3d0ec441738ff3 3 64 1000 20
