@@ -103,7 +103,7 @@ deadbeef / cafefeed = 1c37e0ce43da1c4d
 
 Following https://exegetotrope.blogspot.com/2013/01/cyclic-random-number-generation-using.html
 
-See also code comments within `iff2stepgen.c`.
+See also code comments within [https://github.com/johnkerl/iff2/blob/main/64/iff2stepgen.c](iff2stepgen.c).
 
 ```
 $ ./iff2stepgen 6d3d0ec441738ff3 3 64 1000 20
